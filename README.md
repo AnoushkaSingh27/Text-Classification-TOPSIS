@@ -67,5 +67,5 @@ The IMDb movie review dataset is used for sentiment classification.
 
 The TOPSIS ranking identifies the best-performing model based on multiple evaluation criteria.
 
- **Top Model:** ALBERT
- **Reason:** Best trade-off between accuracy and efficiency
+ **Top Model:** DistilBERT
+ 
